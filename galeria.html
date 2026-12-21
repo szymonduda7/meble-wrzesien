@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galeria realizacji | Meble Ogrodowe Wrzesień, Miechów</title>
+<meta name="description" content="Zdjęcia dębowych huśtawek z dachem, kompletów ogrodowych i drewnianych placów zabaw z zakładu F.P.H.U. Wrzesień w Miechowie.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600;700&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.js"></script>
+<link rel="stylesheet" href="styles.css">
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          len: '#ebeae4',
+          front: '#fafaf7',
+          kora: '#22261f',
+          'kora-raised': '#2d3229',
+          'ink-soft': '#50564c',
+          'muted-dark': '#b8bcb2',
+          dab: '#b87a3d',
+          'dab-dark': '#7c4c1c',
+          'dab-light': '#dcab72',
+        },
+        fontFamily: {
+          sans: ['"Instrument Sans"', 'sans-serif'],
+          display: ['"Zilla Slab"', 'serif'],
+        },
+      },
+    },
+  };
+</script>
+</head>
+<body class="bg-len text-kora">
+
+<!-- ============ HEADER ============ -->
+<header id="site-header" class="site-header fixed top-0 left-0 right-0 z-50">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 h-16 md:h-20 flex items-center justify-between gap-4">
+    <a href="index.html" class="focus-ring rounded-md font-display font-bold text-[1.05rem] sm:text-lg md:text-xl tracking-tight leading-none whitespace-nowrap">
+      Meble Ogrodowe <span class="text-dab-dark">Wrzesień</span>
+    </a>
+    <nav class="hidden md:flex items-center gap-8 text-[0.95rem] font-medium" aria-label="Główna nawigacja">
+      <a href="uslugi.html" class="nav-link focus-ring">Oferta</a>
+      <a href="galeria.html" class="nav-link focus-ring" aria-current="page">Realizacje</a>
+      <a href="index.html#kontakt" class="nav-link focus-ring">Kontakt</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <a href="tel:+48508631590" class="btn btn-dark w-11 h-11 !p-0 sm:w-auto sm:h-auto sm:!px-5 sm:!py-2.5 text-sm" aria-label="Zadzwoń: 508 631 590">
+        <i data-lucide="phone" class="w-4 h-4"></i>
+        <span class="hidden sm:inline">508 631 590</span>
+      </a>
+      <button id="menu-toggle" class="md:hidden btn btn-outline w-11 h-11 !p-0" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mobile-menu">
+        <i data-lucide="menu" class="w-5 h-5"></i>
+      </button>
+    </div>
+  </div>
+  <nav id="mobile-menu" class="mobile-menu md:hidden absolute left-0 right-0 top-full bg-front border-b border-black/10 px-5 py-4" aria-label="Menu mobilne">
+    <ul class="flex flex-col text-lg font-semibold">
+      <li><a href="uslugi.html" class="block py-3 border-b border-black/5">Oferta</a></li>
+      <li><a href="galeria.html" class="block py-3 border-b border-black/5" aria-current="page">Realizacje</a></li>
+      <li><a href="index.html#kontakt" class="block py-3">Kontakt</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+<!-- ============ INTRO ============ -->
+<section class="relative overflow-hidden pt-28 md:pt-36 pb-10 md:pb-12 px-5 md:px-8">
+  <div class="grain"></div>
+  <div class="relative max-w-7xl mx-auto">
+    <a href="index.html" class="text-link text-sm"><i data-lucide="arrow-left" class="w-4 h-4"></i> Strona główna</a>
+    <h1 class="heading-xl mt-6 max-w-4xl">Galeria <span class="oak-mark">realizacji</span></h1>
+    <p class="lead mt-6 max-w-2xl">26 zdjęć huśtawek, kompletów i&nbsp;placów zabaw z&nbsp;naszego zakładu. Wybierz rodzaj mebli albo przeglądaj wszystko. Kliknij zdjęcie, żeby je powiększyć.</p>
+    <div class="mt-9 flex flex-wrap gap-2" role="group" aria-label="Filtruj zdjęcia">
+      <button type="button" class="btn btn-dark px-4 py-2 text-sm gallery-filter" data-filter="wszystkie" aria-pressed="true">Wszystkie <span class="opacity-60">26</span></button>
+      <button type="button" class="btn btn-outline px-4 py-2 text-sm gallery-filter" data-filter="hustawki" aria-pressed="false">Huśtawki <span class="opacity-60">14</span></button>
+      <button type="button" class="btn btn-outline px-4 py-2 text-sm gallery-filter" data-filter="komplety" aria-pressed="false">Komplety ogrodowe <span class="opacity-60">6</span></button>
+      <button type="button" class="btn btn-outline px-4 py-2 text-sm gallery-filter" data-filter="place" aria-pressed="false">Place zabaw <span class="opacity-60">6</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALERIA ============ -->
+<section class="pb-20 md:pb-28 px-5 md:px-8">
+  <div class="max-w-7xl mx-auto">
+    <div class="gallery">
+      <button type="button" class="gallery-item" data-cat="hustawki" data-full="images/5.webp" data-caption="Huśtawka z dachem i rzeźbionymi słupami na tarasie z kostki" aria-label="Powiększ: Huśtawka z dachem i rzeźbionymi słupami na tarasie z kostki"><img src="images/5.webp" alt="Huśtawka z dachem i rzeźbionymi słupami na tarasie z kostki" width="1600" height="1202" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-cat="komplety" data-full="images/23.webp" data-caption="Komplet ogrodowy z rzeźbionymi oparciami przed góralskim domem" aria-label="Powiększ: Komplet ogrodowy z rzeźbionymi oparciami przed góralskim domem"><img src="images/23.webp" alt="Komplet ogrodowy z rzeźbionymi oparciami przed góralskim domem" width="960" height="720" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-cat="place" data-full="images/16.webp" data-caption="Plac zabaw z wieżą, zjeżdżalnią i czterema huśtawkami" aria-label="Powiększ: Plac zabaw z wieżą, zjeżdżalnią i czterema huśtawkami"><img src="images/16.webp" alt="Plac zabaw z wieżą, zjeżdżalnią i czterema huśtawkami" width="1600" height="1088" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-cat="hustawki" data-full="images/1.webp" data-caption="Dębowa huśtawka z dachem na kamiennym tarasie w ogrodzie" aria-label="Powiększ: Dębowa huśtawka z dachem na kamiennym tarasie w ogrodzie"><img src="images/1.webp" alt="Dębowa huśtawka z dachem na kamiennym tarasie w ogrodzie" width="1600" height="1200" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-cat="hustawki" data-full="images/12.webp" data-caption="Huśtawka z rzeźbionymi słupami i oparciem w kwiaty" aria-label="Powiększ: Huśtawka z rzeźbionymi słupami i oparciem w kwiaty"><img src="images/12.webp" alt="Huśtawka z rzeźbionymi słupami i oparciem w kwiaty" width="1490" height="1119" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-cat="komplety" data-full="images/21.webp" data-caption="Komplet ogrodowy: stół, dwie ławy i dwa fotele" aria-label="Powiększ: Komplet ogrodowy: stół, dwie ławy i dwa fotele"><img src="images/21.webp" alt="Komplet ogrodowy: stół, dwie ławy i dwa fotele" width="1600" height="1201" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-cat="place" data-full="images/14.webp" data-caption="Plac zabaw z domkiem, zjeżdżalnią i huśtawką bocianie gniazdo" aria-label="Powiększ: Plac zabaw z domkiem, zjeżdżalnią i huśtawką bocianie gniazdo"><img src="images/14.webp" alt="Plac zabaw z domkiem, zjeżdżalnią i huśtawką bocianie gniazdo" width="1237" height="1236" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-cat="hustawki" data-full="images/25.webp" data-caption="Huśtawka z dachem i rzeźbionymi słupami wśród kwiatów" aria-label="Powiększ: Huśtawka z dachem i rzeźbionymi słupami wśród kwiatów"><img src="images/25.webp" alt="Huśtawka z dachem i rzeźbionymi słupami wśród kwiatów" width="878" height="658" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-cat="komplety" data-full="images/24.webp" data-caption="Komplet ogrodowy i huśtawka z dachem na tle gór" aria-label="Powiększ: Komplet ogrodowy i huśtawka z dachem na tle gór"><img src="images/24.webp" alt="Komplet ogrodowy i huśtawka z dachem na tle gór" width="960" height="541" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-cat="hustawki" data-full="images/11.webp" data-caption="Huśtawka z dachem i rzeźbieniami na słupach" aria-label="Powiększ: Huśtawka z dachem i rzeźbieniami na słupach"><img src="images/11.webp" alt="Huśtawka z dachem i rzeźbieniami na słupach" width="1397" height="1049" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-cat="hustawki" data-full="images/7.webp" data-caption="Huśtawka z dachem i rzeźbionym oparciem ławki" aria-label="Powiększ: Huśtawka z dachem i rzeźbionym oparciem ławki"><img src="images/7.webp" alt="Huśtawka z dachem i rzeźbionym oparciem ławki" width="1389" height="1042" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-cat="place" data-full="images/13.webp" data-caption="Plac zabaw z wieżą, ścianką wspinaczkową i huśtawkami" aria-label="Powiększ: Plac zabaw z wieżą, ścianką wspinaczkową i huśtawkami"><img src="images/13.webp" alt="Plac zabaw z wieżą, ścianką wspinaczkową i huśtawkami" width="1231" height="826" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-cat="hustawki" data-full="images/10.webp" data-caption="Huśtawka z rzeźbionym oparciem w przydomowym sadzie" aria-label="Powiększ: Huśtawka z rzeźbionym oparciem w przydomowym sadzie"><img src="images/10.webp" alt="Huśtawka z rzeźbionym oparciem w przydomowym sadzie" width="1600" height="1201" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-cat="hustawki" data-full="images/3.webp" data-caption="Huśtawka z dachem ustawiona na betonowych stopach" aria-label="Powiększ: Huśtawka z dachem ustawiona na betonowych stopach"><img src="images/3.webp" alt="Huśtawka z dachem ustawiona na betonowych stopach" width="1201" height="1600" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-cat="place" data-full="images/26.webp" data-caption="Plac zabaw z niebieską zjeżdżalnią na żwirowym podłożu" aria-label="Powiększ: Plac zabaw z niebieską zjeżdżalnią na żwirowym podłożu"><img src="images/26.webp" alt="Plac zabaw z niebieską zjeżdżalnią na żwirowym podłożu" width="960" height="541" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-cat="hustawki" data-full="images/6.webp" data-caption="Huśtawka bez dachu z ławką z grubych bali" aria-label="Powiększ: Huśtawka bez dachu z ławką z grubych bali"><img src="images/6.webp" alt="Huśtawka bez dachu z ławką z grubych bali" width="1039" height="1384" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-cat="komplety" data-full="images/18.webp" data-caption="Blat stołu z grubych desek o naturalnej krawędzi" aria-label="Powiększ: Blat stołu z grubych desek o naturalnej krawędzi"><img src="images/18.webp" alt="Blat stołu z grubych desek o naturalnej krawędzi" width="1300" height="1299" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-cat="place" data-full="images/15.webp" data-caption="Wieża ze zjeżdżalnią i belką na huśtawki" aria-label="Powiększ: Wieża ze zjeżdżalnią i belką na huśtawki"><img src="images/15.webp" alt="Wieża ze zjeżdżalnią i belką na huśtawki" width="1600" height="1144" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-cat="hustawki" data-full="images/9.webp" data-caption="Huśtawka z dachem przy żywopłocie" aria-label="Powiększ: Huśtawka z dachem przy żywopłocie"><img src="images/9.webp" alt="Huśtawka z dachem przy żywopłocie" width="1228" height="924" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-cat="hustawki" data-full="images/2.webp" data-caption="Bale połączone na drewniane kołki i hak z grubą liną" aria-label="Powiększ: Bale połączone na drewniane kołki i hak z grubą liną"><img src="images/2.webp" alt="Bale połączone na drewniane kołki i hak z grubą liną" width="1201" height="1600" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-cat="hustawki" data-full="images/4.webp" data-caption="Gruba lina huśtawki przy ciosanym słupie" aria-label="Powiększ: Gruba lina huśtawki przy ciosanym słupie"><img src="images/4.webp" alt="Gruba lina huśtawki przy ciosanym słupie" width="1201" height="1600" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-cat="hustawki" data-full="images/8.webp" data-caption="Huśtawka z prostą belką i ławką zawieszoną na linach" aria-label="Powiększ: Huśtawka z prostą belką i ławką zawieszoną na linach"><img src="images/8.webp" alt="Huśtawka z prostą belką i ławką zawieszoną na linach" width="1386" height="1040" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-cat="place" data-full="images/17.webp" data-caption="Wieża z drabinką, zjeżdżalnią i huśtawkami" aria-label="Powiększ: Wieża z drabinką, zjeżdżalnią i huśtawkami"><img src="images/17.webp" alt="Wieża z drabinką, zjeżdżalnią i huśtawkami" width="1164" height="1164" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-cat="komplety" data-full="images/19.webp" data-caption="Ława z oparciem z desek o falistej krawędzi" aria-label="Powiększ: Ława z oparciem z desek o falistej krawędzi"><img src="images/19.webp" alt="Ława z oparciem z desek o falistej krawędzi" width="1300" height="1299" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-cat="komplety" data-full="images/20.webp" data-caption="Oparcia i siedziska z wyraźnym usłojeniem drewna" aria-label="Powiększ: Oparcia i siedziska z wyraźnym usłojeniem drewna"><img src="images/20.webp" alt="Oparcia i siedziska z wyraźnym usłojeniem drewna" width="1300" height="1299" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-cat="hustawki" data-full="images/22.webp" data-caption="Huśtawki z dachem i bez dachu ustawione obok siebie" aria-label="Powiększ: Huśtawki z dachem i bez dachu ustawione obok siebie"><img src="images/22.webp" alt="Huśtawki z dachem i bez dachu ustawione obok siebie" width="1126" height="551" loading="lazy"></button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section id="wycena" class="relative bg-kora text-front on-dark overflow-hidden">
+  <div class="grain"></div>
+  <div class="relative max-w-7xl mx-auto px-5 md:px-8 py-20 md:py-24">
+    <div class="beam mb-12 md:mb-14" aria-hidden="true"></div>
+    <div class="grid lg:grid-cols-[1.2fr_1fr] gap-10 items-center">
+      <div class="reveal">
+        <h2 class="heading-lg">Masz upatrzony model? <span class="text-dab-light">Zapytaj o&nbsp;cenę i&nbsp;termin.</span></h2>
+        <p class="lead mt-5 max-w-2xl">Zadzwoń albo wyślij zdjęcie huśtawki, kompletu czy placu zabaw, który Ci się spodobał. Powiemy, ile kosztuje, kiedy będzie gotowy i&nbsp;jak go odebrać.</p>
+      </div>
+      <div class="flex flex-col sm:flex-row lg:flex-col gap-3 lg:items-end reveal">
+        <a href="tel:+48508631590" class="btn btn-oak px-7 py-4 text-base"><i data-lucide="phone" class="w-5 h-5"></i> 508 631 590</a>
+        <a href="mailto:mebleogrodowewrzesien@interia.pl?subject=Zapytanie%20o%20meble%20ogrodowe" class="btn btn-outline px-7 py-4 text-base"><i data-lucide="mail" class="w-5 h-5"></i> Napisz e-mail</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="bg-kora text-muted-dark on-dark">
+  <div class="wood h-2 w-full" aria-hidden="true"></div>
+  <div class="max-w-7xl mx-auto px-5 md:px-8 py-12 grid md:grid-cols-3 gap-8 text-[0.95rem]">
+    <div>
+      <p class="font-display font-bold text-xl text-front tracking-tight">Meble Ogrodowe <span class="text-dab-light">Wrzesień</span></p>
+      <p class="mt-2">F.P.H.U. Wrzesień. Rodzinny zakład z&nbsp;Miechowa: huśtawki, meble ogrodowe i&nbsp;place zabaw z&nbsp;drewna.</p>
+    </div>
+    <div>
+      <p class="text-front font-semibold">Kontakt</p>
+      <p class="mt-2"><a href="tel:+48508631590" class="hover:text-dab-light transition-colors">508 631 590</a><br><a href="mailto:mebleogrodowewrzesien@interia.pl" class="hover:text-dab-light transition-colors break-all">mebleogrodowewrzesien@interia.pl</a><br>Targowa 6, 32-200 Miechów</p>
+    </div>
+    <div>
+      <p class="text-front font-semibold">Strona</p>
+      <p class="mt-2 flex flex-col gap-1">
+        <a href="uslugi.html" class="hover:text-dab-light transition-colors w-fit">Oferta</a>
+        <a href="galeria.html" class="hover:text-dab-light transition-colors w-fit">Galeria realizacji</a>
+        <a href="index.html#kontakt" class="hover:text-dab-light transition-colors w-fit">Kontakt i&nbsp;dojazd</a>
+      </p>
+    </div>
+  </div>
+  <div class="border-t border-white/10">
+    <p class="max-w-7xl mx-auto px-5 md:px-8 py-5 text-sm">© <span id="year">2026</span> F.P.H.U. Wrzesień, Miechów</p>
+  </div>
+</footer>
+
+<!-- ============ LIGHTBOX ============ -->
+<div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Podgląd zdjęcia">
+  <button id="lb-close" class="lb-btn top-4 right-4" aria-label="Zamknij"><i data-lucide="x" class="w-5 h-5"></i></button>
+  <button id="lb-prev" class="lb-btn left-3 md:left-6 top-[calc(50%-1.5rem)]" aria-label="Poprzednie zdjęcie"><i data-lucide="chevron-left" class="w-5 h-5"></i></button>
+  <button id="lb-next" class="lb-btn right-3 md:right-6 top-[calc(50%-1.5rem)]" aria-label="Następne zdjęcie"><i data-lucide="chevron-right" class="w-5 h-5"></i></button>
+  <figure>
+    <img id="lb-img" src="" alt="">
+    <figcaption id="lb-cap"></figcaption>
+  </figure>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>

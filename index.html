@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meble Ogrodowe Wrzesień | Dębowe huśtawki i meble ogrodowe, Miechów</title>
+<meta name="description" content="Rodzinny zakład F.P.H.U. Wrzesień z Miechowa. Dębowe huśtawki z dachem, komplety ogrodowe ze stołem i ławami oraz drewniane place zabaw. Targowa 6, 32-200 Miechów. Tel. 508 631 590.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600;700&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.js"></script>
+<link rel="stylesheet" href="styles.css">
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          len: '#ebeae4',
+          front: '#fafaf7',
+          kora: '#22261f',
+          'kora-raised': '#2d3229',
+          'ink-soft': '#50564c',
+          'muted-dark': '#b8bcb2',
+          dab: '#b87a3d',
+          'dab-dark': '#7c4c1c',
+          'dab-light': '#dcab72',
+        },
+        fontFamily: {
+          sans: ['"Instrument Sans"', 'sans-serif'],
+          display: ['"Zilla Slab"', 'serif'],
+        },
+      },
+    },
+  };
+</script>
+</head>
+<body class="bg-len text-kora">
+
+<!-- ============ HEADER ============ -->
+<header id="site-header" class="site-header fixed top-0 left-0 right-0 z-50">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 h-16 md:h-20 flex items-center justify-between gap-4">
+    <a href="index.html" class="focus-ring rounded-md font-display font-bold text-[1.05rem] sm:text-lg md:text-xl tracking-tight leading-none whitespace-nowrap">
+      Meble Ogrodowe <span class="text-dab-dark">Wrzesień</span>
+    </a>
+    <nav class="hidden md:flex items-center gap-8 text-[0.95rem] font-medium" aria-label="Główna nawigacja">
+      <a href="uslugi.html" class="nav-link focus-ring">Oferta</a>
+      <a href="#realizacje" class="nav-link focus-ring">Realizacje</a>
+      <a href="#kontakt" class="nav-link focus-ring">Kontakt</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <a href="tel:+48508631590" class="btn btn-dark w-11 h-11 !p-0 sm:w-auto sm:h-auto sm:!px-5 sm:!py-2.5 text-sm" aria-label="Zadzwoń: 508 631 590">
+        <i data-lucide="phone" class="w-4 h-4"></i>
+        <span class="hidden sm:inline">508 631 590</span>
+      </a>
+      <button id="menu-toggle" class="md:hidden btn btn-outline w-11 h-11 !p-0" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mobile-menu">
+        <i data-lucide="menu" class="w-5 h-5"></i>
+      </button>
+    </div>
+  </div>
+  <nav id="mobile-menu" class="mobile-menu md:hidden absolute left-0 right-0 top-full bg-front border-b border-black/10 px-5 py-4" aria-label="Menu mobilne">
+    <ul class="flex flex-col text-lg font-semibold">
+      <li><a href="uslugi.html" class="block py-3 border-b border-black/5">Oferta</a></li>
+      <li><a href="#realizacje" class="block py-3 border-b border-black/5">Realizacje</a></li>
+      <li><a href="#kontakt" class="block py-3">Kontakt</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+<!-- ============ HERO ============ -->
+<section class="relative overflow-hidden pt-28 md:pt-36 pb-16 md:pb-24 px-5 md:px-8">
+  <div class="grain"></div>
+  <div class="relative max-w-7xl mx-auto grid lg:grid-cols-[1fr_1.05fr] gap-12 lg:gap-16 items-center">
+    <div>
+      <h1 class="heading-xl">Dębowe huśtawki i&nbsp;meble do <span class="oak-mark">Twojego ogrodu</span></h1>
+      <p class="lead mt-6 max-w-xl">Rodzinny zakład z&nbsp;Miechowa. Z&nbsp;grubych, ręcznie obrabianych bali robimy huśtawki z&nbsp;dachem i&nbsp;bez, komplety ze stołem i&nbsp;ławami oraz drewniane place zabaw dla dzieci.</p>
+      <div class="mt-9 flex flex-wrap gap-3">
+        <a href="tel:+48508631590" class="btn btn-oak px-6 py-4 text-base">
+          <i data-lucide="phone" class="w-5 h-5"></i> Zadzwoń: 508 631 590
+        </a>
+        <a href="#wycena" class="btn btn-outline px-6 py-4 text-base">Zapytaj o cenę</a>
+      </div>
+      <ul class="mt-10 flex flex-wrap gap-x-7 gap-y-3 text-[0.95rem] text-ink-soft">
+        <li class="flex items-center gap-2"><i data-lucide="users" class="w-4 h-4 text-dab-dark"></i><strong class="text-kora">4,7 tys.</strong> obserwujących na Facebooku</li>
+        <li class="flex items-center gap-2"><i data-lucide="clock" class="w-4 h-4 text-dab-dark"></i>Pn–Pt 7:00–21:00</li>
+        <li class="flex items-center gap-2"><i data-lucide="map-pin" class="w-4 h-4 text-dab-dark"></i>Targowa 6, Miechów</li>
+      </ul>
+    </div>
+
+    <div class="collage">
+      <div class="photo collage-main">
+        <img src="images/3.webp" alt="Dębowa huśtawka z dachem ustawiona na trawniku przy domu" style="object-position:40% 50%">
+      </div>
+      <div class="photo collage-top">
+        <img src="images/23.webp" alt="Komplet ogrodowy ze stołem, ławami i fotelami przed góralskim domem">
+      </div>
+      <div class="photo collage-bottom">
+        <img src="images/16.webp" alt="Drewniany plac zabaw z wieżą, zjeżdżalnią i huśtawkami">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ OFERTA ============ -->
+<section id="oferta" class="relative py-20 md:py-28 px-5 md:px-8 bg-front border-y border-black/5">
+  <div class="max-w-7xl mx-auto">
+    <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12 reveal">
+      <div class="max-w-2xl">
+        <h2 class="heading-lg">Co robimy w&nbsp;zakładzie</h2>
+        <p class="lead mt-4">Wszystko powstaje u&nbsp;nas w&nbsp;Miechowie, od cięcia bali po ostatnie rzeźbienie. Tutaj też można obejrzeć i&nbsp;kupić gotowe meble.</p>
+      </div>
+      <a href="uslugi.html" class="text-link shrink-0">Cała oferta <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-5">
+      <a href="uslugi.html#z-dachem" class="surface card-link p-6 md:p-7 flex flex-col reveal">
+        <span class="icon-chip"><i data-lucide="house" class="w-5 h-5"></i></span>
+        <h3 class="heading-md mt-5">Huśtawki z&nbsp;dachem</h3>
+        <p class="mt-2 text-ink-soft">Ławka na grubej linie pod dachem, który daje cień w&nbsp;upał i&nbsp;chroni przed deszczem.</p>
+        <span class="text-link mt-auto pt-5">Zobacz więcej <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
+      </a>
+      <a href="uslugi.html#klasyczne" class="surface card-link p-6 md:p-7 flex flex-col reveal">
+        <span class="icon-chip"><i data-lucide="tree-deciduous" class="w-5 h-5"></i></span>
+        <h3 class="heading-md mt-5">Huśtawki bez dachu</h3>
+        <p class="mt-2 text-ink-soft">Konstrukcja z&nbsp;bali z&nbsp;górną belką i&nbsp;ławką z&nbsp;oparciem. Często z&nbsp;rzeźbionymi słupami.</p>
+        <span class="text-link mt-auto pt-5">Zobacz więcej <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
+      </a>
+      <a href="uslugi.html#komplety" class="surface card-link p-6 md:p-7 flex flex-col reveal">
+        <span class="icon-chip"><i data-lucide="armchair" class="w-5 h-5"></i></span>
+        <h3 class="heading-md mt-5">Komplety ogrodowe</h3>
+        <p class="mt-2 text-ink-soft">Stół z&nbsp;grubych desek, ławy z&nbsp;oparciem i&nbsp;fotele. Na taras, pod wiatę albo na trawnik.</p>
+        <span class="text-link mt-auto pt-5">Zobacz więcej <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
+      </a>
+      <a href="uslugi.html#place-zabaw" class="surface card-link p-6 md:p-7 flex flex-col reveal">
+        <span class="icon-chip"><i data-lucide="castle" class="w-5 h-5"></i></span>
+        <h3 class="heading-md mt-5">Place zabaw</h3>
+        <p class="mt-2 text-ink-soft">Wieże z&nbsp;daszkiem, zjeżdżalnie, drabinki i&nbsp;belki na kilka huśtawek naraz.</p>
+        <span class="text-link mt-auto pt-5">Zobacz więcej <i data-lucide="arrow-right" class="w-4 h-4"></i></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DLACZEGO ============ -->
+<section class="relative py-20 md:py-28 px-5 md:px-8">
+  <div class="max-w-7xl mx-auto grid lg:grid-cols-[1fr_1.1fr] gap-12 lg:gap-16 items-center">
+    <div class="photo aspect-[4/5] lg:aspect-[4/4.6] reveal">
+      <img src="images/2.webp" alt="Dębowe bale połączone na drewniane kołki, z hakiem i grubą liną huśtawki" loading="lazy">
+    </div>
+    <div>
+      <h2 class="heading-lg reveal">Meble, które postoją w&nbsp;ogrodzie latami</h2>
+      <p class="lead mt-4 reveal">Nasze meble poznasz po tym, że nie da się ich pomylić z&nbsp;niczym ze sklepu. Każdy słup jest trochę inny, bo każdy bal obrabiamy ręcznie.</p>
+      <div class="mt-10 grid sm:grid-cols-2 gap-x-8 gap-y-9">
+        <div class="reveal">
+          <i data-lucide="trees" class="w-6 h-6 text-dab-dark"></i>
+          <h3 class="font-display font-bold text-xl mt-3 tracking-tight">Grube bale z&nbsp;dębu</h3>
+          <p class="mt-2 text-ink-soft">Słupy i&nbsp;belki z&nbsp;całych bali, a&nbsp;nie z&nbsp;cienkich listew. Masywna konstrukcja nie chwieje się przy bujaniu.</p>
+        </div>
+        <div class="reveal">
+          <i data-lucide="hammer" class="w-6 h-6 text-dab-dark"></i>
+          <h3 class="font-display font-bold text-xl mt-3 tracking-tight">Ciesielskie połączenia</h3>
+          <p class="mt-2 text-ink-soft">Elementy łączymy na drewniane kołki, jak w&nbsp;dawnych konstrukcjach. Widać to dobrze na zdjęciu.</p>
+        </div>
+        <div class="reveal">
+          <i data-lucide="flower-2" class="w-6 h-6 text-dab-dark"></i>
+          <h3 class="font-display font-bold text-xl mt-3 tracking-tight">Rzeźbione zdobienia</h3>
+          <p class="mt-2 text-ink-soft">Kwiaty, liście i&nbsp;ornamenty wycinane w&nbsp;słupach i&nbsp;oparciach ławek. Każdy egzemplarz ma swój wzór.</p>
+        </div>
+        <div class="reveal">
+          <i data-lucide="handshake" class="w-6 h-6 text-dab-dark"></i>
+          <h3 class="font-display font-bold text-xl mt-3 tracking-tight">Rodzinny zakład</h3>
+          <p class="mt-2 text-ink-soft">Rozmawiasz bezpośrednio z&nbsp;ludźmi, którzy te meble robią. Bez pośredników i&nbsp;bez infolinii.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section id="wycena" class="relative bg-kora text-front on-dark overflow-hidden">
+  <div class="grain"></div>
+  <div class="relative max-w-7xl mx-auto px-5 md:px-8 py-20 md:py-24">
+    <div class="beam mb-12 md:mb-14" aria-hidden="true"></div>
+    <div class="grid lg:grid-cols-[1.2fr_1fr] gap-10 items-center">
+      <div class="reveal">
+        <h2 class="heading-lg">Masz upatrzony model? <span class="text-dab-light">Zapytaj o&nbsp;cenę i&nbsp;termin.</span></h2>
+        <p class="lead mt-5 max-w-2xl">Zadzwoń albo wyślij zdjęcie huśtawki, kompletu czy placu zabaw, który Ci się spodobał. Powiemy, ile kosztuje, kiedy będzie gotowy i&nbsp;jak go odebrać.</p>
+      </div>
+      <div class="flex flex-col sm:flex-row lg:flex-col gap-3 lg:items-end reveal">
+        <a href="tel:+48508631590" class="btn btn-oak px-7 py-4 text-base"><i data-lucide="phone" class="w-5 h-5"></i> 508 631 590</a>
+        <a href="mailto:mebleogrodowewrzesien@interia.pl?subject=Zapytanie%20o%20meble%20ogrodowe" class="btn btn-outline px-7 py-4 text-base"><i data-lucide="mail" class="w-5 h-5"></i> Napisz e-mail</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REALIZACJE ============ -->
+<section id="realizacje" class="py-20 md:py-28 px-5 md:px-8">
+  <div class="max-w-7xl mx-auto">
+    <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12 reveal">
+      <div class="max-w-2xl">
+        <h2 class="heading-lg">Realizacje</h2>
+        <p class="lead mt-4">Huśtawki, komplety i&nbsp;place zabaw w&nbsp;ogrodach naszych klientów. Kliknij zdjęcie, żeby je powiększyć.</p>
+      </div>
+      <p class="text-ink-soft text-[0.95rem] md:text-right max-w-xs">Nowe zdjęcia wrzucamy na Facebooku:<br><strong class="text-kora">Meble Ogrodowe Wrzesień</strong></p>
+    </div>
+
+    <div class="gallery">
+      <button type="button" class="gallery-item" data-full="images/5.webp" data-caption="Huśtawka z dachem i rzeźbionymi słupami na tarasie z kostki" aria-label="Powiększ: Huśtawka z dachem i rzeźbionymi słupami na tarasie z kostki"><img src="images/5.webp" alt="Huśtawka z dachem i rzeźbionymi słupami na tarasie z kostki" width="1600" height="1202" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-full="images/23.webp" data-caption="Komplet ogrodowy z rzeźbionymi oparciami przed góralskim domem" aria-label="Powiększ: Komplet ogrodowy z rzeźbionymi oparciami przed góralskim domem"><img src="images/23.webp" alt="Komplet ogrodowy z rzeźbionymi oparciami przed góralskim domem" width="960" height="720" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-full="images/16.webp" data-caption="Plac zabaw z wieżą, zjeżdżalnią i czterema huśtawkami" aria-label="Powiększ: Plac zabaw z wieżą, zjeżdżalnią i czterema huśtawkami"><img src="images/16.webp" alt="Plac zabaw z wieżą, zjeżdżalnią i czterema huśtawkami" width="1600" height="1088" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-full="images/1.webp" data-caption="Dębowa huśtawka z dachem na kamiennym tarasie w ogrodzie" aria-label="Powiększ: Dębowa huśtawka z dachem na kamiennym tarasie w ogrodzie"><img src="images/1.webp" alt="Dębowa huśtawka z dachem na kamiennym tarasie w ogrodzie" width="1600" height="1200" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-full="images/12.webp" data-caption="Huśtawka z rzeźbionymi słupami i oparciem w kwiaty" aria-label="Powiększ: Huśtawka z rzeźbionymi słupami i oparciem w kwiaty"><img src="images/12.webp" alt="Huśtawka z rzeźbionymi słupami i oparciem w kwiaty" width="1490" height="1119" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-full="images/21.webp" data-caption="Komplet ogrodowy: stół, dwie ławy i dwa fotele" aria-label="Powiększ: Komplet ogrodowy: stół, dwie ławy i dwa fotele"><img src="images/21.webp" alt="Komplet ogrodowy: stół, dwie ławy i dwa fotele" width="1600" height="1201" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-full="images/14.webp" data-caption="Plac zabaw z domkiem, zjeżdżalnią i huśtawką bocianie gniazdo" aria-label="Powiększ: Plac zabaw z domkiem, zjeżdżalnią i huśtawką bocianie gniazdo"><img src="images/14.webp" alt="Plac zabaw z domkiem, zjeżdżalnią i huśtawką bocianie gniazdo" width="1237" height="1236" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-full="images/25.webp" data-caption="Huśtawka z dachem i rzeźbionymi słupami wśród kwiatów" aria-label="Powiększ: Huśtawka z dachem i rzeźbionymi słupami wśród kwiatów"><img src="images/25.webp" alt="Huśtawka z dachem i rzeźbionymi słupami wśród kwiatów" width="878" height="658" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-full="images/24.webp" data-caption="Komplet ogrodowy i huśtawka z dachem na tle gór" aria-label="Powiększ: Komplet ogrodowy i huśtawka z dachem na tle gór"><img src="images/24.webp" alt="Komplet ogrodowy i huśtawka z dachem na tle gór" width="960" height="541" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-full="images/11.webp" data-caption="Huśtawka z dachem i rzeźbieniami na słupach" aria-label="Powiększ: Huśtawka z dachem i rzeźbieniami na słupach"><img src="images/11.webp" alt="Huśtawka z dachem i rzeźbieniami na słupach" width="1397" height="1049" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-full="images/7.webp" data-caption="Huśtawka z dachem i rzeźbionym oparciem ławki" aria-label="Powiększ: Huśtawka z dachem i rzeźbionym oparciem ławki"><img src="images/7.webp" alt="Huśtawka z dachem i rzeźbionym oparciem ławki" width="1389" height="1042" loading="lazy"></button>
+      <button type="button" class="gallery-item" data-full="images/13.webp" data-caption="Plac zabaw z wieżą, ścianką wspinaczkową i huśtawkami" aria-label="Powiększ: Plac zabaw z wieżą, ścianką wspinaczkową i huśtawkami"><img src="images/13.webp" alt="Plac zabaw z wieżą, ścianką wspinaczkową i huśtawkami" width="1231" height="826" loading="lazy"></button>
+      <button type="button" class="gallery-item is-hidden" data-full="images/10.webp" data-caption="Huśtawka z rzeźbionym oparciem w przydomowym sadzie" aria-label="Powiększ: Huśtawka z rzeźbionym oparciem w przydomowym sadzie"><img src="images/10.webp" alt="Huśtawka z rzeźbionym oparciem w przydomowym sadzie" width="1600" height="1201" loading="lazy"></button>
+      <button type="button" class="gallery-item is-hidden" data-full="images/3.webp" data-caption="Huśtawka z dachem ustawiona na betonowych stopach" aria-label="Powiększ: Huśtawka z dachem ustawiona na betonowych stopach"><img src="images/3.webp" alt="Huśtawka z dachem ustawiona na betonowych stopach" width="1201" height="1600" loading="lazy"></button>
+      <button type="button" class="gallery-item is-hidden" data-full="images/26.webp" data-caption="Plac zabaw z niebieską zjeżdżalnią na żwirowym podłożu" aria-label="Powiększ: Plac zabaw z niebieską zjeżdżalnią na żwirowym podłożu"><img src="images/26.webp" alt="Plac zabaw z niebieską zjeżdżalnią na żwirowym podłożu" width="960" height="541" loading="lazy"></button>
+      <button type="button" class="gallery-item is-hidden" data-full="images/6.webp" data-caption="Huśtawka bez dachu z ławką z grubych bali" aria-label="Powiększ: Huśtawka bez dachu z ławką z grubych bali"><img src="images/6.webp" alt="Huśtawka bez dachu z ławką z grubych bali" width="1039" height="1384" loading="lazy"></button>
+      <button type="button" class="gallery-item is-hidden" data-full="images/18.webp" data-caption="Blat stołu z grubych desek o naturalnej krawędzi" aria-label="Powiększ: Blat stołu z grubych desek o naturalnej krawędzi"><img src="images/18.webp" alt="Blat stołu z grubych desek o naturalnej krawędzi" width="1300" height="1299" loading="lazy"></button>
+      <button type="button" class="gallery-item is-hidden" data-full="images/15.webp" data-caption="Wieża ze zjeżdżalnią i belką na huśtawki" aria-label="Powiększ: Wieża ze zjeżdżalnią i belką na huśtawki"><img src="images/15.webp" alt="Wieża ze zjeżdżalnią i belką na huśtawki" width="1600" height="1144" loading="lazy"></button>
+      <button type="button" class="gallery-item is-hidden" data-full="images/9.webp" data-caption="Huśtawka z dachem przy żywopłocie" aria-label="Powiększ: Huśtawka z dachem przy żywopłocie"><img src="images/9.webp" alt="Huśtawka z dachem przy żywopłocie" width="1228" height="924" loading="lazy"></button>
+      <button type="button" class="gallery-item is-hidden" data-full="images/2.webp" data-caption="Bale połączone na drewniane kołki i hak z grubą liną" aria-label="Powiększ: Bale połączone na drewniane kołki i hak z grubą liną"><img src="images/2.webp" alt="Bale połączone na drewniane kołki i hak z grubą liną" width="1201" height="1600" loading="lazy"></button>
+    </div>
+    <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-3">
+      <button id="gallery-more" class="btn btn-outline px-7 py-3.5">Pokaż więcej zdjęć <i data-lucide="chevron-down" class="w-4 h-4"></i></button>
+      <a href="galeria.html" class="btn btn-dark px-7 py-3.5">Cała galeria (26 zdjęć) <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ KONTAKT ============ -->
+<section id="kontakt" class="py-20 md:py-28 px-5 md:px-8 bg-front border-t border-black/5">
+  <div class="max-w-7xl mx-auto">
+    <div class="max-w-2xl mb-12 reveal">
+      <h2 class="heading-lg">Przyjedź zobaczyć meble na żywo</h2>
+      <p class="lead mt-4">Zakład jest przy ulicy Targowej w&nbsp;Miechowie. Przed przyjazdem zadzwoń, sprawdzimy, czy model, który Cię interesuje, jest akurat na miejscu.</p>
+    </div>
+
+    <div class="grid lg:grid-cols-[1fr_1.25fr] gap-5">
+      <div class="surface p-6 md:p-8 reveal">
+        <ul class="space-y-6">
+          <li>
+            <a href="tel:+48508631590" class="group flex items-start gap-4 rounded-md focus-ring">
+              <span class="icon-chip shrink-0"><i data-lucide="phone" class="w-5 h-5"></i></span>
+              <span><span class="block text-sm text-ink-soft">Telefon</span><span class="block font-display font-bold text-2xl tracking-tight group-hover:text-dab-dark transition-colors">508 631 590</span></span>
+            </a>
+          </li>
+          <li>
+            <a href="mailto:mebleogrodowewrzesien@interia.pl" class="group flex items-start gap-4 rounded-md focus-ring">
+              <span class="icon-chip shrink-0"><i data-lucide="mail" class="w-5 h-5"></i></span>
+              <span class="min-w-0"><span class="block text-sm text-ink-soft">E-mail</span><span class="block font-semibold text-lg break-all group-hover:text-dab-dark transition-colors">mebleogrodowewrzesien@interia.pl</span></span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Targowa+6,+32-200+Miech%C3%B3w" target="_blank" rel="noopener" class="group flex items-start gap-4 rounded-md focus-ring">
+              <span class="icon-chip shrink-0"><i data-lucide="map-pin" class="w-5 h-5"></i></span>
+              <span><span class="block text-sm text-ink-soft">Adres</span><span class="block font-semibold text-lg group-hover:text-dab-dark transition-colors">Targowa 6, 32-200 Miechów</span><span class="block text-sm text-dab-dark font-semibold mt-1">Wyznacz trasę</span></span>
+            </a>
+          </li>
+        </ul>
+
+        <div class="mt-8 pt-6 border-t border-black/10">
+          <h3 class="font-display font-bold text-lg tracking-tight flex items-center gap-2"><i data-lucide="clock" class="w-5 h-5 text-dab-dark"></i>Godziny otwarcia</h3>
+          <div class="mt-3 text-[0.98rem]">
+            <div class="hours-row" data-day="1"><span>Poniedziałek</span><span>7:00–21:00</span></div>
+            <div class="hours-row" data-day="2"><span>Wtorek</span><span>7:00–21:00</span></div>
+            <div class="hours-row" data-day="3"><span>Środa</span><span>7:00–21:00</span></div>
+            <div class="hours-row" data-day="4"><span>Czwartek</span><span>7:00–21:00</span></div>
+            <div class="hours-row" data-day="5"><span>Piątek</span><span>7:00–21:00</span></div>
+            <div class="hours-row" data-day="6"><span>Sobota</span><span>Zamknięte</span></div>
+            <div class="hours-row" data-day="0"><span>Niedziela</span><span>Zamknięte</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="photo min-h-[340px] lg:min-h-0 reveal">
+        <iframe title="Mapa dojazdu: Targowa 6, Miechów" src="https://maps.google.com/maps?q=Targowa%206%2C%2032-200%20Miech%C3%B3w&amp;z=15&amp;output=embed" class="w-full h-full min-h-[340px] border-0" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="bg-kora text-muted-dark on-dark">
+  <div class="wood h-2 w-full" aria-hidden="true"></div>
+  <div class="max-w-7xl mx-auto px-5 md:px-8 py-12 grid md:grid-cols-3 gap-8 text-[0.95rem]">
+    <div>
+      <p class="font-display font-bold text-xl text-front tracking-tight">Meble Ogrodowe <span class="text-dab-light">Wrzesień</span></p>
+      <p class="mt-2">F.P.H.U. Wrzesień. Rodzinny zakład z&nbsp;Miechowa: huśtawki, meble ogrodowe i&nbsp;place zabaw z&nbsp;drewna.</p>
+    </div>
+    <div>
+      <p class="text-front font-semibold">Kontakt</p>
+      <p class="mt-2"><a href="tel:+48508631590" class="hover:text-dab-light transition-colors">508 631 590</a><br><a href="mailto:mebleogrodowewrzesien@interia.pl" class="hover:text-dab-light transition-colors break-all">mebleogrodowewrzesien@interia.pl</a><br>Targowa 6, 32-200 Miechów</p>
+    </div>
+    <div>
+      <p class="text-front font-semibold">Strona</p>
+      <p class="mt-2 flex flex-col gap-1">
+        <a href="uslugi.html" class="hover:text-dab-light transition-colors w-fit">Oferta</a>
+        <a href="galeria.html" class="hover:text-dab-light transition-colors w-fit">Galeria realizacji</a>
+        <a href="#kontakt" class="hover:text-dab-light transition-colors w-fit">Kontakt i&nbsp;dojazd</a>
+      </p>
+    </div>
+  </div>
+  <div class="border-t border-white/10">
+    <p class="max-w-7xl mx-auto px-5 md:px-8 py-5 text-sm">© <span id="year">2026</span> F.P.H.U. Wrzesień, Miechów</p>
+  </div>
+</footer>
+
+<!-- ============ LIGHTBOX ============ -->
+<div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Podgląd zdjęcia">
+  <button id="lb-close" class="lb-btn top-4 right-4" aria-label="Zamknij"><i data-lucide="x" class="w-5 h-5"></i></button>
+  <button id="lb-prev" class="lb-btn left-3 md:left-6 top-[calc(50%-1.5rem)]" aria-label="Poprzednie zdjęcie"><i data-lucide="chevron-left" class="w-5 h-5"></i></button>
+  <button id="lb-next" class="lb-btn right-3 md:right-6 top-[calc(50%-1.5rem)]" aria-label="Następne zdjęcie"><i data-lucide="chevron-right" class="w-5 h-5"></i></button>
+  <figure>
+    <img id="lb-img" src="" alt="">
+    <figcaption id="lb-cap"></figcaption>
+  </figure>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
